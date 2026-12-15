@@ -154,3 +154,10 @@ def test_demo_without_rounds_names_the_parser_version(monkeypatch, tmp_path):
     monkeypatch.setattr(parser, "DemoParser", NoEvents)
     with pytest.raises(parser.DemoParseError, match=r"новее, чем понимает demoparser2 \d"):
         parse_demo(tmp_path / "x.dem")
+
+
+def test_parser_reads_demos_since_october_2026_on_every_platform():
+    # demos recorded since October 2026 lose round_end below 0.42.1; a Linux server pinned 0.42.0 before
+    from importlib.metadata import version
+
+    assert tuple(int(x) for x in version("demoparser2").split(".")[:3]) >= (0, 42, 1)

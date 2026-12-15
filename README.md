@@ -27,6 +27,8 @@ make install                           # uv sync + npm install
 make serve                             # API + интерфейс на http://localhost:8000
 ```
 
+**Сервер (Docker):** `docker compose up -d --build`, ключи и прокси — [docs/DEPLOY.md](docs/DEPLOY.md).
+
 Разработка: `make backend` (:8000) + `make frontend` (:5173, прокси `/api`).
 Необязательно: `make radars` — радары карт для тактической карты (без них карта рисуется схемой по реальным координатам).
 
@@ -61,6 +63,8 @@ make e2e-ux      # E2E интерфейса: фазы входа, медленн
 
 ## Документация
 * [docs/UX.md](docs/UX.md) — язык движения, загрузка, ошибки, уведомления, поведение при плохой сети.
+* [docs/HANDOVER.md](docs/HANDOVER.md) — для разработчика: запуск на Mac, ключи, карта кода, встраивание.
+* [docs/DEPLOY.md](docs/DEPLOY.md) — сервер в Docker: ключи, прокси с HTTPS, обновление, бэкап, ограничения.
 * [docs/WINDOWS.md](docs/WINDOWS.md) — запуск на Windows 11, обновление, данные, Tailscale.
 * [docs/PRIVATE_BETA_REPORT.md](docs/PRIVATE_BETA_REPORT.md) — стабилизация к закрытой бете: найденные дефекты, проверки, ограничения.
 * [docs/PHASE2_REPORT.md](docs/PHASE2_REPORT.md) — что сделано и проверено во втором этапе, ограничения.
