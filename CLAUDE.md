@@ -18,6 +18,7 @@ demo analysis, coaching, prediction tracking. The owner talks Russian; answer in
 - Windows: `setup.cmd` (deps + build + `backend\.env`), `start.cmd`, `stop.cmd`, `status.cmd`,
   `share.cmd` / `unshare.cmd` (Tailscale, see below). Data: `%LOCALAPPDATA%\FaceitIntelligence\data`, logs next to it.
 - macOS/Linux: `make install`, `make serve` (http://localhost:8000).
+- Server: `Dockerfile` + `compose.yaml` (one container, one worker, data in volume `/data`); see `docs/DEPLOY.md`.
 - Checks: `make test`, `make lint`; browser E2E `make e2e-beta`, `make e2e-ux` (self-contained, mock FACEIT).
 
 ## Sharing with friends (Tailscale) — what to do when the owner asks
