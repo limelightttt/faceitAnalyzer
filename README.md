@@ -63,6 +63,7 @@ make e2e-ux      # E2E интерфейса: фазы входа, медленн
 
 ## Документация
 * [docs/UX.md](docs/UX.md) — язык движения, загрузка, ошибки, уведомления, поведение при плохой сети.
+* [docs/HANDOVER.md](docs/HANDOVER.md) — для разработчика: запуск на Mac, ключи, карта кода, встраивание.
 * [docs/DEPLOY.md](docs/DEPLOY.md) — сервер в Docker: ключи, прокси с HTTPS, обновление, бэкап, ограничения.
 * [docs/WINDOWS.md](docs/WINDOWS.md) — запуск на Windows 11, обновление, данные, Tailscale.
 * [docs/PRIVATE_BETA_REPORT.md](docs/PRIVATE_BETA_REPORT.md) — стабилизация к закрытой бете: найденные дефекты, проверки, ограничения.
